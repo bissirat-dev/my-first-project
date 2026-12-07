@@ -2,3 +2,5 @@ My First Git Project
 
 Today I'm learning Git!
 This is my first commit.
+The first step is the most important step.
+I am glad I made it this far!
